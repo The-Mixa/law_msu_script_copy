@@ -6,55 +6,6 @@ X-LAW-MSU-SETTINGS:Бакалавриат (основное отделен
  ие)|1|101
 X-WR-TIMEZONE:Europe/Moscow
 BEGIN:VEVENT
-SUMMARY:412Б\, История отечественного государ
- ства и права[Лк]
-DTSTART;TZID=Europe/Moscow:20261020T104500
-DTEND;TZID=Europe/Moscow:20261020T121500
-DTSTAMP:20261027T084443Z
-UID:law-msu-Бакалавриат (основное отделение)-1
- -101-2026-10-20-2-История отечественного госуда
- рства и права[Лк]-412Б
-DESCRIPTION:Полянский Павел Львович
-LOCATION:ауд. 412Б
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:427Б\, История отечественного государ
- ства и права[Сем]
-DTSTART;TZID=Europe/Moscow:20261020T130000
-DTEND;TZID=Europe/Moscow:20261020T143000
-DTSTAMP:20261027T084443Z
-UID:law-msu-Бакалавриат (основное отделение)-1
- -101-2026-10-20-3-История отечественного госуда
- рства и права[Сем]-427Б
-DESCRIPTION:Полянский Павел Львович
-LOCATION:ауд. 427Б
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:210Б\, Информационные технологии в юр
- идической деятельности[Лк]
-DTSTART;TZID=Europe/Moscow:20261020T144500
-DTEND;TZID=Europe/Moscow:20261020T161500
-DTSTAMP:20261027T084443Z
-UID:law-msu-Бакалавриат (основное отделение)-1
- -101-2026-10-20-4-Информационные технологии в ю
- ридической деятельности[Лк]-210Б
-DESCRIPTION:Воронин Максим Валерьевич
-LOCATION:ауд. 210Б
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:508Б\, Английский язык\, в том числе ан
- глийский язык в сфере юриспруденции[Лб]
-DTSTART;TZID=Europe/Moscow:20261020T163000
-DTEND;TZID=Europe/Moscow:20261020T180000
-DTSTAMP:20261027T084443Z
-UID:law-msu-Бакалавриат (основное отделение)-1
- -101-2026-10-20-5-Английский язык\, в том числе а
- нглийский язык в сфере юриспруденции[Лб]
- -508Б
-DESCRIPTION:бд26-01а
-LOCATION:ауд. 508Б
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:с/база\, Физическая культура[Лб]
 DTSTART;TZID=Europe/Moscow:20261021T090000
 DTEND;TZID=Europe/Moscow:20261021T103000
@@ -2125,7 +2076,7 @@ BEGIN:VEVENT
 SUMMARY:512А\, 12:00-16:00
 DTSTART;TZID=Europe/Moscow:20261214T104500
 DTEND;TZID=Europe/Moscow:20261214T121500
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-14-2-12:00-16:00-512А
 DESCRIPTION:История государства и права заруб
@@ -2136,7 +2087,7 @@ BEGIN:VEVENT
 SUMMARY:512А\, 12:00-16:00
 DTSTART;TZID=Europe/Moscow:20261214T130000
 DTEND;TZID=Europe/Moscow:20261214T143000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-14-3-12:00-16:00-512А
 DESCRIPTION:История государства и права заруб
@@ -2147,7 +2098,7 @@ BEGIN:VEVENT
 SUMMARY:512А\, 12:00-16:00
 DTSTART;TZID=Europe/Moscow:20261214T144500
 DTEND;TZID=Europe/Moscow:20261214T161500
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-14-4-12:00-16:00-512А
 DESCRIPTION:История государства и права заруб
@@ -2159,7 +2110,7 @@ SUMMARY:412Б\, История отечественного государ
  ства и права[Лк]
 DTSTART;TZID=Europe/Moscow:20261215T104500
 DTEND;TZID=Europe/Moscow:20261215T121500
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-15-2-История отечественного госуда
  рства и права[Лк]-412Б
@@ -2171,7 +2122,7 @@ SUMMARY:427Б\, История отечественного государ
  ства и права[Сем]
 DTSTART;TZID=Europe/Moscow:20261215T130000
 DTEND;TZID=Europe/Moscow:20261215T143000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-15-3-История отечественного госуда
  рства и права[Сем]-427Б
@@ -2183,7 +2134,7 @@ SUMMARY:508Б\, Английский язык\, в том числе ан
  глийский язык в сфере юриспруденции[Лб]
 DTSTART;TZID=Europe/Moscow:20261215T163000
 DTEND;TZID=Europe/Moscow:20261215T180000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-15-5-Английский язык\, в том числе а
  нглийский язык в сфере юриспруденции[Лб]
@@ -2195,7 +2146,7 @@ BEGIN:VEVENT
 SUMMARY:с/база\, Физическая культура[Зач]
 DTSTART;TZID=Europe/Moscow:20261216T090000
 DTEND;TZID=Europe/Moscow:20261216T103000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-16-1-Физическая культура[Зач]-с/баз
  а
@@ -2206,7 +2157,7 @@ BEGIN:VEVENT
 SUMMARY:438Б\, История России[Сем]
 DTSTART;TZID=Europe/Moscow:20261216T104500
 DTEND;TZID=Europe/Moscow:20261216T121500
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-16-2-История России[Сем]-438Б
 DESCRIPTION:Макарова Елена Ивановна
@@ -2216,7 +2167,7 @@ BEGIN:VEVENT
 SUMMARY:328Б\, Правоохранительные органы[Сем]
 DTSTART;TZID=Europe/Moscow:20261216T130000
 DTEND;TZID=Europe/Moscow:20261216T143000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-16-3-Правоохранительные органы[Сем
  ]-328Б
@@ -2227,7 +2178,7 @@ BEGIN:VEVENT
 SUMMARY:вирт\, 14:45-18:00
 DTSTART;TZID=Europe/Moscow:20261216T144500
 DTEND;TZID=Europe/Moscow:20261216T161500
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-16-4-14:45-18:00-вирт
 DESCRIPTION:факульт.МФК[Зач]
@@ -2238,7 +2189,7 @@ SUMMARY:328Б\, Правоохранительные органы[Конс
  Экз]
 DTSTART;TZID=Europe/Moscow:20261216T163000
 DTEND;TZID=Europe/Moscow:20261216T180000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-16-5-Правоохранительные органы[Кон
  сЭкз]-328Б
@@ -2249,7 +2200,7 @@ BEGIN:VEVENT
 SUMMARY:210Б\, 10:00-14:00
 DTSTART;TZID=Europe/Moscow:20261217T090000
 DTEND;TZID=Europe/Moscow:20261217T103000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-17-1-10:00-14:00-210Б
 DESCRIPTION:Основы российской государственно
@@ -2260,7 +2211,7 @@ BEGIN:VEVENT
 SUMMARY:210Б\, 10:00-14:00
 DTSTART;TZID=Europe/Moscow:20261217T104500
 DTEND;TZID=Europe/Moscow:20261217T121500
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-17-2-10:00-14:00-210Б
 DESCRIPTION:Основы российской государственно
@@ -2271,7 +2222,7 @@ BEGIN:VEVENT
 SUMMARY:431Б\, 14:00-15:30
 DTSTART;TZID=Europe/Moscow:20261217T130000
 DTEND;TZID=Europe/Moscow:20261217T143000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-17-3-14:00-15:30-431Б
 DESCRIPTION:История России[Зач]
@@ -2281,7 +2232,7 @@ BEGIN:VEVENT
 SUMMARY:431Б\, 14:00-15:30
 DTSTART;TZID=Europe/Moscow:20261217T144500
 DTEND;TZID=Europe/Moscow:20261217T161500
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-17-4-14:00-15:30-431Б
 DESCRIPTION:История России[Зач]
@@ -2292,7 +2243,7 @@ SUMMARY:432Б\, Информационные технологии в юр
  идической деятельности[Зач]
 DTSTART;TZID=Europe/Moscow:20261217T163000
 DTEND;TZID=Europe/Moscow:20261217T180000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-17-5-Информационные технологии в ю
  ридической деятельности[Зач]-432Б
@@ -2303,7 +2254,7 @@ BEGIN:VEVENT
 SUMMARY:308Б\, 10:00-14:00
 DTSTART;TZID=Europe/Moscow:20261218T090000
 DTEND;TZID=Europe/Moscow:20261218T103000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-18-1-10:00-14:00-308Б
 DESCRIPTION:Правоохранительные органы[Экз]
@@ -2313,7 +2264,7 @@ BEGIN:VEVENT
 SUMMARY:308Б\, 10:00-14:00
 DTSTART;TZID=Europe/Moscow:20261218T104500
 DTEND;TZID=Europe/Moscow:20261218T121500
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-18-2-10:00-14:00-308Б
 DESCRIPTION:Правоохранительные органы[Экз]
@@ -2323,7 +2274,7 @@ BEGIN:VEVENT
 SUMMARY:308Б\, 10:00-14:00
 DTSTART;TZID=Europe/Moscow:20261218T130000
 DTEND;TZID=Europe/Moscow:20261218T143000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-18-3-10:00-14:00-308Б
 DESCRIPTION:Правоохранительные органы[Экз]
@@ -2333,29 +2284,17 @@ BEGIN:VEVENT
 SUMMARY:326Б\, 12:30-16:15
 DTSTART;TZID=Europe/Moscow:20261218T144500
 DTEND;TZID=Europe/Moscow:20261218T161500
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-18-4-12:30-16:15-326Б
 DESCRIPTION:Русский язык и культура речи[Зач]
 LOCATION:ауд. 326Б
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:418Б\, История отечественного государ
- ства и права[Лк]
-DTSTART;TZID=Europe/Moscow:20261219T163000
-DTEND;TZID=Europe/Moscow:20261219T180000
-DTSTAMP:20261219T085719Z
-UID:law-msu-Бакалавриат (основное отделение)-1
- -101-2026-12-19-5-История отечественного госуда
- рства и права[Лк]-418Б
-DESCRIPTION:Полянский Павел Львович
-LOCATION:ауд. 418Б
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:133Б\, факульт.Латинский язык[Зач]
 DTSTART;TZID=Europe/Moscow:20261221T104500
 DTEND;TZID=Europe/Moscow:20261221T121500
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-21-2-факульт.Латинский язык[Зач]-133Б
 DESCRIPTION:Кувшинская Ирина Владимировна
@@ -2365,7 +2304,7 @@ BEGIN:VEVENT
 SUMMARY:с/база\, Физическая культура[Лб]
 DTSTART;TZID=Europe/Moscow:20261221T130000
 DTEND;TZID=Europe/Moscow:20261221T143000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-21-3-Физическая культура[Лб]-с/база
 DESCRIPTION:Архипова Екатерина Алексеевна
@@ -2375,7 +2314,7 @@ BEGIN:VEVENT
 SUMMARY:412Б\, Теория государства и права[Лк]
 DTSTART;TZID=Europe/Moscow:20261221T144500
 DTEND;TZID=Europe/Moscow:20261221T161500
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-21-4-Теория государства и права[Лк]-
  412Б
@@ -2387,7 +2326,7 @@ SUMMARY:412Б\, История отечественного государ
  ства и права[Лк]
 DTSTART;TZID=Europe/Moscow:20261222T104500
 DTEND;TZID=Europe/Moscow:20261222T121500
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-22-2-История отечественного госуда
  рства и права[Лк]-412Б
@@ -2399,7 +2338,7 @@ SUMMARY:427Б\, История отечественного государ
  ства и права[Сем]
 DTSTART;TZID=Europe/Moscow:20261222T130000
 DTEND;TZID=Europe/Moscow:20261222T143000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-22-3-История отечественного госуда
  рства и права[Сем]-427Б
@@ -2411,7 +2350,7 @@ SUMMARY:508Б\, Английский язык\, в том числе ан
  глийский язык в сфере юриспруденции[Лб]
 DTSTART;TZID=Europe/Moscow:20261222T163000
 DTEND;TZID=Europe/Moscow:20261222T180000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-22-5-Английский язык\, в том числе а
  нглийский язык в сфере юриспруденции[Лб]
@@ -2423,7 +2362,7 @@ BEGIN:VEVENT
 SUMMARY:с/база\, Физическая культура[Зач]
 DTSTART;TZID=Europe/Moscow:20261223T090000
 DTEND;TZID=Europe/Moscow:20261223T103000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-23-1-Физическая культура[Зач]-с/баз
  а
@@ -2434,7 +2373,7 @@ BEGIN:VEVENT
 SUMMARY:438Б\, История России[Сем]
 DTSTART;TZID=Europe/Moscow:20261223T104500
 DTEND;TZID=Europe/Moscow:20261223T121500
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-23-2-История России[Сем]-438Б
 DESCRIPTION:Макарова Елена Ивановна
@@ -2444,7 +2383,7 @@ BEGIN:VEVENT
 SUMMARY:328Б\, Правоохранительные органы[Сем]
 DTSTART;TZID=Europe/Moscow:20261223T130000
 DTEND;TZID=Europe/Moscow:20261223T143000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-23-3-Правоохранительные органы[Сем
  ]-328Б
@@ -2455,7 +2394,7 @@ BEGIN:VEVENT
 SUMMARY:вирт\, 14:45-18:00
 DTSTART;TZID=Europe/Moscow:20261223T144500
 DTEND;TZID=Europe/Moscow:20261223T161500
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-23-4-14:45-18:00-вирт
 DESCRIPTION:факульт.МФК[Зач]
@@ -2465,7 +2404,7 @@ BEGIN:VEVENT
 SUMMARY:вирт\, 14:45-18:00
 DTSTART;TZID=Europe/Moscow:20261223T163000
 DTEND;TZID=Europe/Moscow:20261223T180000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-23-5-14:45-18:00-вирт
 DESCRIPTION:факульт.МФК[Зач]
@@ -2475,7 +2414,7 @@ BEGIN:VEVENT
 SUMMARY:210Б\, 10:00-14:00
 DTSTART;TZID=Europe/Moscow:20261224T090000
 DTEND;TZID=Europe/Moscow:20261224T103000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-24-1-10:00-14:00-210Б
 DESCRIPTION:Основы российской государственно
@@ -2486,7 +2425,7 @@ BEGIN:VEVENT
 SUMMARY:210Б\, 10:00-14:00
 DTSTART;TZID=Europe/Moscow:20261224T104500
 DTEND;TZID=Europe/Moscow:20261224T121500
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-24-2-10:00-14:00-210Б
 DESCRIPTION:Основы российской государственно
@@ -2497,7 +2436,7 @@ BEGIN:VEVENT
 SUMMARY:210Б\, 10:00-14:00
 DTSTART;TZID=Europe/Moscow:20261224T130000
 DTEND;TZID=Europe/Moscow:20261224T143000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-24-3-10:00-14:00-210Б
 DESCRIPTION:Основы российской государственно
@@ -2508,7 +2447,7 @@ BEGIN:VEVENT
 SUMMARY:431Б\, 14:00-15:30
 DTSTART;TZID=Europe/Moscow:20261224T130000
 DTEND;TZID=Europe/Moscow:20261224T143000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-24-3-14:00-15:30-431Б
 DESCRIPTION:История России[Зач]
@@ -2518,7 +2457,7 @@ BEGIN:VEVENT
 SUMMARY:431Б\, 14:00-15:30
 DTSTART;TZID=Europe/Moscow:20261224T144500
 DTEND;TZID=Europe/Moscow:20261224T161500
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-24-4-14:00-15:30-431Б
 DESCRIPTION:История России[Зач]
@@ -2529,7 +2468,7 @@ SUMMARY:432Б\, Информационные технологии в юр
  идической деятельности[Зач]
 DTSTART;TZID=Europe/Moscow:20261224T163000
 DTEND;TZID=Europe/Moscow:20261224T180000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-24-5-Информационные технологии в ю
  ридической деятельности[Зач]-432Б
@@ -2540,7 +2479,7 @@ BEGIN:VEVENT
 SUMMARY:133Б\, 09:00-12:15
 DTSTART;TZID=Europe/Moscow:20261225T090000
 DTEND;TZID=Europe/Moscow:20261225T103000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-25-1-09:00-12:15-133Б
 DESCRIPTION:Английский язык\, в том числе англ
@@ -2551,7 +2490,7 @@ BEGIN:VEVENT
 SUMMARY:133Б\, 09:00-12:15
 DTSTART;TZID=Europe/Moscow:20261225T104500
 DTEND;TZID=Europe/Moscow:20261225T121500
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-25-2-09:00-12:15-133Б
 DESCRIPTION:Английский язык\, в том числе англ
@@ -2562,7 +2501,7 @@ BEGIN:VEVENT
 SUMMARY:326Б\, 12:30-16:15
 DTSTART;TZID=Europe/Moscow:20261225T130000
 DTEND;TZID=Europe/Moscow:20261225T143000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-25-3-12:30-16:15-326Б
 DESCRIPTION:Русский язык и культура речи[Зач]
@@ -2572,29 +2511,17 @@ BEGIN:VEVENT
 SUMMARY:326Б\, 12:30-16:15
 DTSTART;TZID=Europe/Moscow:20261225T144500
 DTEND;TZID=Europe/Moscow:20261225T161500
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-25-4-12:30-16:15-326Б
 DESCRIPTION:Русский язык и культура речи[Зач]
 LOCATION:ауд. 326Б
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:418Б\, История отечественного государ
- ства и права[Лк]
-DTSTART;TZID=Europe/Moscow:20261226T163000
-DTEND;TZID=Europe/Moscow:20261226T180000
-DTSTAMP:20261219T085719Z
-UID:law-msu-Бакалавриат (основное отделение)-1
- -101-2026-12-26-5-История отечественного госуда
- рства и права[Лк]-418Б
-DESCRIPTION:Полянский Павел Львович
-LOCATION:ауд. 418Б
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:435Б\, Теория государства и права[Зач]
 DTSTART;TZID=Europe/Moscow:20261228T130000
 DTEND;TZID=Europe/Moscow:20261228T143000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-28-3-Теория государства и права[Зач
  ]-435Б
@@ -2606,7 +2533,7 @@ SUMMARY:412Б\, История отечественного государ
  ства и права[Лк]
 DTSTART;TZID=Europe/Moscow:20261229T104500
 DTEND;TZID=Europe/Moscow:20261229T121500
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-29-2-История отечественного госуда
  рства и права[Лк]-412Б
@@ -2618,7 +2545,7 @@ SUMMARY:427Б\, История отечественного государ
  ства и права[Сем]
 DTSTART;TZID=Europe/Moscow:20261229T130000
 DTEND;TZID=Europe/Moscow:20261229T143000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-29-3-История отечественного госуда
  рства и права[Сем]-427Б
@@ -2630,7 +2557,7 @@ SUMMARY:508Б\, Английский язык\, в том числе ан
  глийский язык в сфере юриспруденции[Лб]
 DTSTART;TZID=Europe/Moscow:20261229T163000
 DTEND;TZID=Europe/Moscow:20261229T180000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-29-5-Английский язык\, в том числе а
  нглийский язык в сфере юриспруденции[Лб]
@@ -2642,7 +2569,7 @@ BEGIN:VEVENT
 SUMMARY:с/база\, Физическая культура[Зач]
 DTSTART;TZID=Europe/Moscow:20261230T090000
 DTEND;TZID=Europe/Moscow:20261230T103000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-30-1-Физическая культура[Зач]-с/баз
  а
@@ -2653,7 +2580,7 @@ BEGIN:VEVENT
 SUMMARY:438Б\, История России[Сем]
 DTSTART;TZID=Europe/Moscow:20261230T104500
 DTEND;TZID=Europe/Moscow:20261230T121500
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-30-2-История России[Сем]-438Б
 DESCRIPTION:Макарова Елена Ивановна
@@ -2663,7 +2590,7 @@ BEGIN:VEVENT
 SUMMARY:328Б\, Правоохранительные органы[Сем]
 DTSTART;TZID=Europe/Moscow:20261230T130000
 DTEND;TZID=Europe/Moscow:20261230T143000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-30-3-Правоохранительные органы[Сем
  ]-328Б
@@ -2674,7 +2601,7 @@ BEGIN:VEVENT
 SUMMARY:вирт\, 14:45-18:00
 DTSTART;TZID=Europe/Moscow:20261230T144500
 DTEND;TZID=Europe/Moscow:20261230T161500
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-30-4-14:45-18:00-вирт
 DESCRIPTION:факульт.МФК[Зач]
@@ -2685,7 +2612,7 @@ SUMMARY:328Б\, Правоохранительные органы[Конс
  Экз]
 DTSTART;TZID=Europe/Moscow:20261230T163000
 DTEND;TZID=Europe/Moscow:20261230T180000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-30-5-Правоохранительные органы[Кон
  сЭкз]-328Б
@@ -2696,7 +2623,7 @@ BEGIN:VEVENT
 SUMMARY:210Б\, 10:00-14:00
 DTSTART;TZID=Europe/Moscow:20261231T090000
 DTEND;TZID=Europe/Moscow:20261231T103000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-31-1-10:00-14:00-210Б
 DESCRIPTION:Основы российской государственно
@@ -2707,7 +2634,7 @@ BEGIN:VEVENT
 SUMMARY:210Б\, 10:00-14:00
 DTSTART;TZID=Europe/Moscow:20261231T104500
 DTEND;TZID=Europe/Moscow:20261231T121500
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-31-2-10:00-14:00-210Б
 DESCRIPTION:Основы российской государственно
@@ -2718,7 +2645,7 @@ BEGIN:VEVENT
 SUMMARY:431Б\, 14:00-15:30
 DTSTART;TZID=Europe/Moscow:20261231T130000
 DTEND;TZID=Europe/Moscow:20261231T143000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-31-3-14:00-15:30-431Б
 DESCRIPTION:История России[Зач]
@@ -2728,7 +2655,7 @@ BEGIN:VEVENT
 SUMMARY:431Б\, 14:00-15:30
 DTSTART;TZID=Europe/Moscow:20261231T144500
 DTEND;TZID=Europe/Moscow:20261231T161500
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-31-4-14:00-15:30-431Б
 DESCRIPTION:История России[Зач]
@@ -2739,7 +2666,7 @@ SUMMARY:432Б\, Информационные технологии в юр
  идической деятельности[Зач]
 DTSTART;TZID=Europe/Moscow:20261231T163000
 DTEND;TZID=Europe/Moscow:20261231T180000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2026-12-31-5-Информационные технологии в ю
  ридической деятельности[Зач]-432Б
@@ -2750,7 +2677,7 @@ BEGIN:VEVENT
 SUMMARY:308Б\, 10:00-14:00
 DTSTART;TZID=Europe/Moscow:20270101T090000
 DTEND;TZID=Europe/Moscow:20270101T103000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2027-01-01-1-10:00-14:00-308Б
 DESCRIPTION:Правоохранительные органы[Экз]
@@ -2760,7 +2687,7 @@ BEGIN:VEVENT
 SUMMARY:308Б\, 10:00-14:00
 DTSTART;TZID=Europe/Moscow:20270101T104500
 DTEND;TZID=Europe/Moscow:20270101T121500
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2027-01-01-2-10:00-14:00-308Б
 DESCRIPTION:Правоохранительные органы[Экз]
@@ -2770,7 +2697,7 @@ BEGIN:VEVENT
 SUMMARY:308Б\, 10:00-14:00
 DTSTART;TZID=Europe/Moscow:20270101T130000
 DTEND;TZID=Europe/Moscow:20270101T143000
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2027-01-01-3-10:00-14:00-308Б
 DESCRIPTION:Правоохранительные органы[Экз]
@@ -2780,22 +2707,10 @@ BEGIN:VEVENT
 SUMMARY:326Б\, 12:30-16:15
 DTSTART;TZID=Europe/Moscow:20270101T144500
 DTEND;TZID=Europe/Moscow:20270101T161500
-DTSTAMP:20261219T085719Z
+DTSTAMP:20261220T090606Z
 UID:law-msu-Бакалавриат (основное отделение)-1
  -101-2027-01-01-4-12:30-16:15-326Б
 DESCRIPTION:Русский язык и культура речи[Зач]
 LOCATION:ауд. 326Б
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:418Б\, История отечественного государ
- ства и права[Лк]
-DTSTART;TZID=Europe/Moscow:20270102T163000
-DTEND;TZID=Europe/Moscow:20270102T180000
-DTSTAMP:20261219T085719Z
-UID:law-msu-Бакалавриат (основное отделение)-1
- -101-2027-01-02-5-История отечественного госуда
- рства и права[Лк]-418Б
-DESCRIPTION:Полянский Павел Львович
-LOCATION:ауд. 418Б
 END:VEVENT
 END:VCALENDAR
